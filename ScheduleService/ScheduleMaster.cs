@@ -40,8 +40,8 @@ namespace ScheduleService
 					&& fi.Name.Substring(3,10) == "-schedule-")
 				{
 					var jsonFile = fi.Name;
-					Debug.WriteLine($"Loading schedule from {jsonFile}");
-                    LoadSchedule(jsonFile);
+					Console.WriteLine($"Loading schedule from {jsonFile}");
+					LoadSchedule(jsonFile);
 				}
 			}
 		}
